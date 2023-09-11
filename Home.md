@@ -1,0 +1,1 @@
+Working with hexadecimals and binary is as challenging as I remember from last year seeing all the hexit information was really cool and I am excited to see where it goes. the two games were informational as well but I am pretty sure the binary game took a year or two off my life with level 4.  
